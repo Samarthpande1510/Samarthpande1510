@@ -8,7 +8,7 @@
 
 I'm a student. I'm really into astrophysics, with a keen interest in physics and finance, and I love building things in my free time.
 
-I've done a lot of heavy lifting in backend, including an internship in it.
+I've done a lot of heavy lifting in backend, including an internship at [URBN](https://urbnworld.com).
 
 **right now**
 
@@ -19,6 +19,11 @@ I've done a lot of heavy lifting in backend, including an internship in it.
 
 - [NumPy images in DeckGL maps](https://github.com/holoviz/panel/pull/9656)
 - [caching PyArrow tables by value](https://github.com/holoviz/panel/pull/9636)
+
+**wins**
+
+- 2nd out of 700+ teams, Qiskit Hackathon 2026
+- won 4 college AI hackathons
 
 <br clear="both">
 
@@ -35,6 +40,14 @@ I've done a lot of heavy lifting in backend, including an internship in it.
 <p align="center">
   <a href="https://samarthpande1510.github.io/NICK/playground/">try NICK in your browser</a> ·
   <a href="https://samarthpande1510.github.io/NICK/">read the docs</a>
+</p>
+
+<h3 align="center">say hi</h3>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/sam1510">linkedin</a> ·
+  <a href="mailto:samarthpande68@gmail.com">samarthpande68@gmail.com</a> ·
+  <a href="https://samarthpande-portfolio.vercel.app">portfolio</a>
 </p>
 
 <br>
