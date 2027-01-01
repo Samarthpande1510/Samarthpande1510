@@ -6,7 +6,7 @@
 
 ### hey, i'm samarth
 
-I'm a student in Mumbai. I'm really into astrophysics, with a keen interest in physics and finance, and I love building things in my free time.
+I'm a student. I'm really into astrophysics, with a keen interest in physics and finance, and I love building things in my free time.
 
 I've done a lot of heavy lifting in backend, including an internship in it.
 
