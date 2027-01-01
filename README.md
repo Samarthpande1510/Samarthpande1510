@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" alt="samarth pande: student. physics, finance, building things" width="100%">
+<img src="assets/banner.svg" alt="samarth pande: physics, finance, compilers" width="100%">
 
 <br>
 
